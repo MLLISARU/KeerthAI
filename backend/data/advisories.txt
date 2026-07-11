@@ -1,0 +1,63 @@
+CROP: Rice
+DISEASE: Rice Blast
+SYMPTOMS: Spindle-shaped spots with gray centers on leaves; lesions on nodes causing neck rot.
+RECOMMENDED_CHEMICAL: Tricyclazole 75% WP
+DOSAGE: 120 grams per acre diluted in 200 liters of water.
+SAFETY_INSTRUCTIONS: Wear gloves and protective mask during spraying. Keep livestock away from the field for 7 days.
+PHI: 30 days (Pre-Harvest Interval)
+---
+CROP: Rice
+DISEASE: Leaf Folders / Leafhoppers
+SYMPTOMS: Folded leaves with feeding scars; yellowing of leaf tips.
+RECOMMENDED_CHEMICAL: Carbofuran 3G
+DOSAGE: 12 kg per acre (granular application).
+SAFETY_INSTRUCTIONS: WARNING - High toxicity. Use rubber gloves. BANNED in eco-sensitive zones.
+STATUS: BANNED
+---
+CROP: Tomato
+DISEASE: Powdery Mildew
+SYMPTOMS: White powdery spots on leaves and stems; leaf distortion.
+RECOMMENDED_CHEMICAL: Wettable Sulphur 80% WP
+DOSAGE: 2 grams per liter of water (approx 400 grams per acre).
+SAFETY_INSTRUCTIONS: Apply during cooler hours (early morning or late evening) to avoid leaf burn.
+PHI: 3 days
+---
+CROP: Tomato
+DISEASE: Early Blight
+SYMPTOMS: Dark spots with concentric rings on older leaves; fruit rot.
+RECOMMENDED_CHEMICAL: Mancozeb 75% WP
+DOSAGE: 600-800 grams per acre in 200 liters of water.
+SAFETY_INSTRUCTIONS: Avoid skin contact. Keep honeybees safe by spraying late in the evening.
+PHI: 15 days
+---
+CROP: Wheat
+DISEASE: Yellow Rust
+SYMPTOMS: Linear yellow pustules on leaves; dust-like yellow spores.
+RECOMMENDED_CHEMICAL: Propiconazole 25% EC
+DOSAGE: 200 ml per acre diluted in 200 liters of water.
+SAFETY_INSTRUCTIONS: Ensure uniform spray coverage. Wear protective eyewear.
+PHI: 30 days
+---
+CROP: Cotton
+PEST: Pink Bollworm
+SYMPTOMS: Rosette flowers, holes in bolls with pink larvae feeding inside.
+RECOMMENDED_CHEMICAL: Chlorantraniliprole 18.5% SC
+DOSAGE: 60 ml per acre in 200 liters of water.
+SAFETY_INSTRUCTIONS: Wear full personal protective equipment. Toxic to aquatic life.
+PHI: 22 days
+---
+CROP: Cotton
+PEST: Aphids and Whiteflies
+SYMPTOMS: Sticky honeydew on leaves, curling and yellowing.
+RECOMMENDED_CHEMICAL: Monocrotophos 36% SL
+DOSAGE: 350 ml per acre.
+SAFETY_INSTRUCTIONS: EXTREMELY TOXIC. High drift hazard.
+STATUS: RESTRICTED
+---
+CROP: Maize
+PEST: Fall Armyworm
+SYMPTOMS: Large ragged holes in leaves; larval frass inside the whorl.
+RECOMMENDED_CHEMICAL: Emamectin Benzoate 5% SG
+DOSAGE: 80 grams per acre in 200 liters of water.
+SAFETY_INSTRUCTIONS: Spray directly into the whorls. Use protective clothing.
+PHI: 14 days
